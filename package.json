@@ -41,7 +41,7 @@
     "@zirbel/statistics": "file:vendor/zirbel-statistics-2.0.0.tgz",
     "pg": "8.23.1",
     "three": "0.186.1",
-    "ws": "8.22.0"
+    "ws": "8.23.2"
   },
   "devDependencies": {
     "@gltf-transform/core": "4.5.1",
